@@ -1,1 +1,4 @@
-Welcome to the UnityProject_SoccerStars wiki!
+Project Spec Received 26th of September
+Project Assets received 28th of September
+Development on the project began in October
+I was thinking 3 levels, each getting harder in difficulty. I was leaving the option of Mobile open to yourself depending on if you have enough time with the rest of the implementation of the game. But if you do decide to do it, I would have just a simple forward and back button system possibly on lower left of screen and a jump button, crouch button, sprint button (would have to be pressed with directional buttons for consistency with PC version) and a shoot button (possibly all on lower right of the screen) for the game. Something similar to this https://www.slashgear.com/wp-content/uploads/2014/04/controller-2-600x305.jpg but smaller to allow user to see screen and you wouldn't need the up or down directional keys.
